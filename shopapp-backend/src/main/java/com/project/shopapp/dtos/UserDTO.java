@@ -11,8 +11,6 @@ import java.util.Date;
 @Builder
 @AllArgsConstructor
 @NoArgsConstructor
-@Getter
-@Setter
 public class UserDTO {
     @JsonProperty("fullname")
     private String fullName;

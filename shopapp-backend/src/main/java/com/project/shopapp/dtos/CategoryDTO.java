@@ -4,9 +4,13 @@ import jakarta.validation.constraints.NotEmpty;
 import jakarta.validation.constraints.NotNull;
 import lombok.*;
 
-@Data//toString
-@Getter
-@Setter
+@Data
+//@Getter
+//@Setter
+//@ToString
+//@EqualsAndHashCode
+//@RequiredArgsConstructor
+@Builder
 @AllArgsConstructor
 @NoArgsConstructor
 public class CategoryDTO {
