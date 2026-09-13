@@ -23,7 +23,6 @@ public class SecurityConfig {
         return new BCryptPasswordEncoder(10);
     }
 
-
     //user's detail object
     @Bean
     public UserDetailsService userDetailsService() {
@@ -34,8 +33,7 @@ public class SecurityConfig {
 
     @Bean
     public AuthenticationProvider authenticationProvider() {
-        DaoAuthenticationProvider authProvider = new DaoAuthenticationProvider();
-        authProvider.setUserDetailsService(userDetailsService());
+        DaoAuthenticationProvider authProvider = new DaoAuthenticationProvider(userDetailsService());
         authProvider.setPasswordEncoder(passwordEncoder());
         return authProvider;
     }
